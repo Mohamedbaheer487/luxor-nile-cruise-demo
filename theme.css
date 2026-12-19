@@ -1,0 +1,39 @@
+/* Luxor Nile Cruise - royal night navy + Pharaonic gold */
+:root{--bg:#0b1224;--bg2:#0f1830;--card:#131e3a;--line:rgba(212,175,106,.14);--line2:rgba(212,175,106,.38);--tx:#f2ead8;--tx2:#d6cdb8;--mut:#9a9aae;--acc:#d4af6a;--acc2:#ecd39b;--accTx:#141008;--btn:linear-gradient(180deg,#ecd39b,#c79a4e);--in:#0a1020;--glow:rgba(212,175,106,.1);--disp:'Cormorant Garamond',serif;--dispAr:'Amiri',serif;--dispW:700;--r:6px;--rb:4px}
+html[lang=en] h1,html[lang=en] h2,html[lang=en] .sv-txt h3{font-weight:600;letter-spacing:0}
+html[lang=en] .hero h1{font-size:clamp(44px,5.6vw,84px)}
+.hero h1{font-size:clamp(44px,5.6vw,84px)}
+.kick{letter-spacing:.3em;font-size:12px}
+.kick:before{content:"𓂀";width:auto;height:auto;background:none;font-size:16px;letter-spacing:0}
+.btn{letter-spacing:.06em}
+.brand b{font-family:var(--dispAr)}
+html[lang=en] .brand b{font-family:var(--disp);font-size:22px;letter-spacing:.06em}
+.stats b{font-family:var(--disp);font-size:36px}
+.marquee{background:#0f1830;border-color:var(--line2)}
+.mq div{font-family:var(--disp);font-size:18px;letter-spacing:.2em}
+.sv-panel{border-radius:4px;background:linear-gradient(160deg,#16244a,#0f1830);border-color:var(--line2);position:relative}
+.sv-panel:before{content:"";position:absolute;inset:10px;border:1px solid var(--line);pointer-events:none}
+.sv-vid{border-radius:200px 200px 4px 4px}
+.vf{border-radius:160px 160px 4px 4px}
+.why-c{border-top:2px solid var(--acc)}
+.wall figure{border-radius:4px}
+.rv{border-radius:4px}
+.score b{font-family:var(--disp)}
+/* Nile designer */
+.nl-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.nl-in{background:var(--card);border:1px solid var(--line2);padding:28px;display:grid;gap:16px}
+.nl-lab{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--acc)}
+.nl-routes{display:grid;gap:8px}
+.nl-routes button{padding:14px 16px;border:1px solid var(--line);text-align:start;font-size:16px;color:var(--tx2);transition:.2s}
+.nl-routes button.on{border-color:var(--acc);background:rgba(212,175,106,.08);color:var(--tx)}
+.nl-plan{list-style:none;position:relative;padding-inline-start:34px;display:grid;gap:14px}
+.nl-plan:before{content:"";position:absolute;inset-block:8px;inset-inline-start:10px;width:2px;background:linear-gradient(var(--acc),rgba(212,175,106,.1))}
+.nl-plan li{position:relative;background:var(--card);border:1px solid var(--line);padding:14px 18px}
+.nl-plan li:before{content:"";position:absolute;inset-inline-start:-30px;top:18px;width:12px;height:12px;transform:rotate(45deg);background:var(--acc)}
+.nl-n{font:600 13px var(--en);letter-spacing:.14em;color:var(--acc);text-transform:uppercase}
+.nl-plan p{margin-top:4px;color:var(--tx)}
+.nl-x{display:inline-block;margin-top:8px;margin-inline-end:6px;font-style:normal;font-size:13px;padding:3px 10px;border:1px solid var(--line2);color:var(--acc2)}
+.nl-ok{display:flex;flex-wrap:wrap;gap:12px;align-items:center;color:var(--acc2)}
+@media (max-width:900px){.nl-grid{grid-template-columns:1fr}}
+@media (max-width:600px){.nl-in{padding:18px}.sv-vid{border-radius:140px 140px 4px 4px}}
+.feat input,.feat select,.feat label{min-width:0}
